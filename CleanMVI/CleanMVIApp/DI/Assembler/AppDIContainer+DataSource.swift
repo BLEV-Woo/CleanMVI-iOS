@@ -1,0 +1,20 @@
+//
+//  AppDIContainer+DataSource.swift
+//  CleanMVI
+//
+//  Created by 우영학 on 3/10/26.
+//
+
+import Foundation
+
+import CoreNetwork
+import DataTodo
+
+// DataSource에 NetworkClient를 주입한다.
+extension AppDIContainer {
+  func assembleDataSource() {
+    registerSingleton(TodoDataSource.self) { container in
+      TodoDataSourceImpl(client: container.resolve(NetworkClient.self))
+    }
+  }
+}

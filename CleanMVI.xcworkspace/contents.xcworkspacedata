@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:CleanMVI"
+      name = "CleanMVI">
+      <FileRef
+         location = "group:CleanMVI.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:Feature"
+      name = "Feature">
+      <FileRef
+         location = "group:FeatureMain/FeatureMain.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:Domain"
+      name = "Domain">
+      <FileRef
+         location = "group:DomainMain/DomainTodo.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:Data"
+      name = "Data">
+      <FileRef
+         location = "group:DataTodo/DataTodo.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:Core"
+      name = "Core">
+      <FileRef
+         location = "group:CoreNetwork/CoreNetwork.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Architecture/CoreArchitecture.xcodeproj">
+      </FileRef>
+   </Group>
+</Workspace>
