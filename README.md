@@ -1,4 +1,4 @@
-# CleanMVI
+# CleanMVI: MVI + Clean Architecture (with. SwiftUI)
 
 **iOS에서 Clean Architecture + MVI + DI + 모듈러 구조**를 한 번에 맛볼 수 있는 템플릿입니다.  
 외부 DI 프레임워크 없이 **순수 Swift**로 DI 컨테이너를 직접 구현했고,  
