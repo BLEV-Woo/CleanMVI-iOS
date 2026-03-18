@@ -48,4 +48,11 @@
          location = "group:Architecture/CoreArchitecture.xcodeproj">
       </FileRef>
    </Group>
+   <Group
+      location = "group:Shared"
+      name = "Shared">
+      <FileRef
+         location = "group:SharedNavigation/SharedNavigation.xcodeproj">
+      </FileRef>
+   </Group>
 </Workspace>
