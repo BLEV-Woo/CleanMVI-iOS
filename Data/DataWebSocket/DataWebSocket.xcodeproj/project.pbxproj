@@ -1,0 +1,346 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F77A7A952F6A3356004C2AB4 /* libDomainWebSocket.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77A7A932F6A3356004C2AB4 /* libDomainWebSocket.a */; };
+		F77A7A982F6A335C004C2AB4 /* WebSocketDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77A7A962F6A335C004C2AB4 /* WebSocketDataSource.swift */; };
+		F77A7A9C2F6A342C004C2AB4 /* WebSocketRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77A7A9B2F6A342C004C2AB4 /* WebSocketRepositoryImpl.swift */; };
+		F77A7AA62F6A3C80004C2AB4 /* libCoreWebSocket.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77A7AA52F6A3C80004C2AB4 /* libCoreWebSocket.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F77A7A672F6A3207004C2AB4 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "include/$(PRODUCT_NAME)";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F77A7A692F6A3207004C2AB4 /* libDataWebSocket.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libDataWebSocket.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		F77A7A922F6A3356004C2AB4 /* libCoreSocket.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libCoreSocket.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		F77A7A932F6A3356004C2AB4 /* libDomainWebSocket.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libDomainWebSocket.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		F77A7A962F6A335C004C2AB4 /* WebSocketDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketDataSource.swift; sourceTree = "<group>"; };
+		F77A7A9B2F6A342C004C2AB4 /* WebSocketRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketRepositoryImpl.swift; sourceTree = "<group>"; };
+		F77A7AA52F6A3C80004C2AB4 /* libCoreWebSocket.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libCoreWebSocket.a; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F77A7A662F6A3207004C2AB4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F77A7AA62F6A3C80004C2AB4 /* libCoreWebSocket.a in Frameworks */,
+				F77A7A952F6A3356004C2AB4 /* libDomainWebSocket.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F77A7A602F6A3207004C2AB4 = {
+			isa = PBXGroup;
+			children = (
+				F77A7A972F6A335C004C2AB4 /* Sources */,
+				F77A7A912F6A3356004C2AB4 /* Frameworks */,
+				F77A7A6A2F6A3207004C2AB4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F77A7A6A2F6A3207004C2AB4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F77A7A692F6A3207004C2AB4 /* libDataWebSocket.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F77A7A912F6A3356004C2AB4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F77A7AA52F6A3C80004C2AB4 /* libCoreWebSocket.a */,
+				F77A7A922F6A3356004C2AB4 /* libCoreSocket.a */,
+				F77A7A932F6A3356004C2AB4 /* libDomainWebSocket.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F77A7A972F6A335C004C2AB4 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F77A7A9A2F6A3379004C2AB4 /* Repositories */,
+				F77A7A992F6A3365004C2AB4 /* DataSources */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		F77A7A992F6A3365004C2AB4 /* DataSources */ = {
+			isa = PBXGroup;
+			children = (
+				F77A7A962F6A335C004C2AB4 /* WebSocketDataSource.swift */,
+			);
+			path = DataSources;
+			sourceTree = "<group>";
+		};
+		F77A7A9A2F6A3379004C2AB4 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				F77A7A9B2F6A342C004C2AB4 /* WebSocketRepositoryImpl.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F77A7A682F6A3207004C2AB4 /* DataWebSocket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F77A7A702F6A3207004C2AB4 /* Build configuration list for PBXNativeTarget "DataWebSocket" */;
+			buildPhases = (
+				F77A7A652F6A3207004C2AB4 /* Sources */,
+				F77A7A662F6A3207004C2AB4 /* Frameworks */,
+				F77A7A672F6A3207004C2AB4 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DataWebSocket;
+			packageProductDependencies = (
+			);
+			productName = DataWebSocket;
+			productReference = F77A7A692F6A3207004C2AB4 /* libDataWebSocket.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F77A7A612F6A3207004C2AB4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					F77A7A682F6A3207004C2AB4 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = F77A7A642F6A3207004C2AB4 /* Build configuration list for PBXProject "DataWebSocket" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F77A7A602F6A3207004C2AB4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F77A7A6A2F6A3207004C2AB4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F77A7A682F6A3207004C2AB4 /* DataWebSocket */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F77A7A652F6A3207004C2AB4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F77A7A982F6A335C004C2AB4 /* WebSocketDataSource.swift in Sources */,
+				F77A7A9C2F6A342C004C2AB4 /* WebSocketRepositoryImpl.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F77A7A6E2F6A3207004C2AB4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = LL4B2UX629;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F77A7A6F2F6A3207004C2AB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = LL4B2UX629;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F77A7A712F6A3207004C2AB4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = LL4B2UX629;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F77A7A722F6A3207004C2AB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = LL4B2UX629;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F77A7A642F6A3207004C2AB4 /* Build configuration list for PBXProject "DataWebSocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F77A7A6E2F6A3207004C2AB4 /* Debug */,
+				F77A7A6F2F6A3207004C2AB4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F77A7A702F6A3207004C2AB4 /* Build configuration list for PBXNativeTarget "DataWebSocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F77A7A712F6A3207004C2AB4 /* Debug */,
+				F77A7A722F6A3207004C2AB4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F77A7A612F6A3207004C2AB4 /* Project object */;
+}

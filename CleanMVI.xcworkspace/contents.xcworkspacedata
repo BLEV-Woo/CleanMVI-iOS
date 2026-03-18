@@ -19,6 +19,9 @@
       location = "group:Domain"
       name = "Domain">
       <FileRef
+         location = "group:DomainWebSocket/DomainWebSocket.xcodeproj">
+      </FileRef>
+      <FileRef
          location = "group:DomainMain/DomainTodo.xcodeproj">
       </FileRef>
    </Group>
@@ -26,12 +29,18 @@
       location = "group:Data"
       name = "Data">
       <FileRef
+         location = "group:DataWebSocket/DataWebSocket.xcodeproj">
+      </FileRef>
+      <FileRef
          location = "group:DataTodo/DataTodo.xcodeproj">
       </FileRef>
    </Group>
    <Group
       location = "group:Core"
       name = "Core">
+      <FileRef
+         location = "group:CoreSocket/CoreWebSocket.xcodeproj">
+      </FileRef>
       <FileRef
          location = "group:CoreNetwork/CoreNetwork.xcodeproj">
       </FileRef>
