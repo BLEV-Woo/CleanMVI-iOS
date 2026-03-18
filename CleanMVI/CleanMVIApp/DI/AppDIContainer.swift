@@ -21,6 +21,7 @@ public final class AppDIContainer {
   // MARK: - Initializer
   
   public init() {
+    assembleNavigation()
     assembleCore()
     assembleDataSource()
     assembleRepository()

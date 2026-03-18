@@ -10,6 +10,7 @@ import Foundation
 
 import CoreArchitecture
 import DomainTodo
+import SharedNavigation
 
 // send(Intent) → mutate → (비동기 후) reduce(Effect)로 state와 viewEffect를 갱신한다.
 @MainActor
@@ -25,20 +26,32 @@ public class MainStore: BaseStore {
   // MARK: - UseCase
 
   private let getTodoUseCase: GetTodoUseCaseProtocol
+  
+  // MARK: - Properties
+  
+  private let router: NavigationRouterProtocol
 
   // MARK: - Initializer
 
   private init(
-    getTodoUseCase: GetTodoUseCaseProtocol
+    getTodoUseCase: GetTodoUseCaseProtocol,
+    router: NavigationRouterProtocol
   ) {
     self.state = Main.MainState()
     self.getTodoUseCase = getTodoUseCase
+    self.router = router
   }
 
   // MARK: - Factory
 
-  public static func make(getTodoUseCase: GetTodoUseCaseProtocol) -> MainStore {
-    return MainStore(getTodoUseCase: getTodoUseCase)
+  public static func make(
+    getTodoUseCase: GetTodoUseCaseProtocol,
+    router: NavigationRouterProtocol
+  ) -> MainStore {
+    return MainStore(
+      getTodoUseCase: getTodoUseCase,
+      router: router
+    )
   }
 
   // MARK: - Send

@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		F77A7AC62F6A82E3004C2AB4 /* libSharedNavigation.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77A7AC52F6A82E3004C2AB4 /* libSharedNavigation.a */; };
 		F77B13552F5FE7D100B9B994 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77B13542F5FE7D100B9B994 /* MainView.swift */; };
 		F77B13582F5FE7FE00B9B994 /* MainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77B13572F5FE7FE00B9B994 /* MainStore.swift */; };
 		F77B137D2F5FF60700B9B994 /* MainContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77B137C2F5FF60700B9B994 /* MainContract.swift */; };
@@ -27,6 +28,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		F77A7AC52F6A82E3004C2AB4 /* libSharedNavigation.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libSharedNavigation.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		F77B13462F5FE7B200B9B994 /* libFeatureMain.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libFeatureMain.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		F77B13542F5FE7D100B9B994 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
 		F77B13572F5FE7FE00B9B994 /* MainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainStore.swift; sourceTree = "<group>"; };
@@ -44,6 +46,7 @@
 			files = (
 				F77B13D52F6009ED00B9B994 /* libDomainTodo.a in Frameworks */,
 				F77B14062F60104E00B9B994 /* libCoreArchitecture.a in Frameworks */,
+				F77A7AC62F6A82E3004C2AB4 /* libSharedNavigation.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -96,6 +99,7 @@
 		F77B13B02F5FFBD100B9B994 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				F77A7AC52F6A82E3004C2AB4 /* libSharedNavigation.a */,
 				F77B14052F60104E00B9B994 /* libCoreArchitecture.a */,
 				F77B13D42F6009ED00B9B994 /* libDomainTodo.a */,
 				F77B13B32F5FFEC200B9B994 /* libArchitecture.a */,

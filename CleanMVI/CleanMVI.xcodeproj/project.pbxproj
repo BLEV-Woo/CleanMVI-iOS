@@ -17,6 +17,8 @@
 		F77A7AA12F6A3902004C2AB4 /* libDataWebSocket.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77A7A9E2F6A3902004C2AB4 /* libDataWebSocket.a */; };
 		F77A7AA22F6A3902004C2AB4 /* libDomainWebSocket.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77A7A9F2F6A3902004C2AB4 /* libDomainWebSocket.a */; };
 		F77A7AA42F6A3C76004C2AB4 /* libCoreWebSocket.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77A7AA32F6A3C76004C2AB4 /* libCoreWebSocket.a */; };
+		F77A7AC22F6A7488004C2AB4 /* libSharedNavigation.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77A7AC12F6A7488004C2AB4 /* libSharedNavigation.a */; };
+		F77A7AC42F6A8264004C2AB4 /* AppDIContainer+Navigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77A7AC32F6A8264004C2AB4 /* AppDIContainer+Navigation.swift */; };
 		F77B141B2F6013B900B9B994 /* libCoreArchitecture.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77B14162F6013B900B9B994 /* libCoreArchitecture.a */; };
 		F77B141C2F6013B900B9B994 /* libCoreNetwork.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77B14172F6013B900B9B994 /* libCoreNetwork.a */; };
 		F77B141D2F6013B900B9B994 /* libDataTodo.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F77B14182F6013B900B9B994 /* libDataTodo.a */; };
@@ -37,6 +39,8 @@
 		F77A7A9E2F6A3902004C2AB4 /* libDataWebSocket.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libDataWebSocket.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		F77A7A9F2F6A3902004C2AB4 /* libDomainWebSocket.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libDomainWebSocket.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		F77A7AA32F6A3C76004C2AB4 /* libCoreWebSocket.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libCoreWebSocket.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		F77A7AC12F6A7488004C2AB4 /* libSharedNavigation.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libSharedNavigation.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		F77A7AC32F6A8264004C2AB4 /* AppDIContainer+Navigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDIContainer+Navigation.swift"; sourceTree = "<group>"; };
 		F77B14162F6013B900B9B994 /* libCoreArchitecture.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libCoreArchitecture.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		F77B14172F6013B900B9B994 /* libCoreNetwork.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libCoreNetwork.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		F77B14182F6013B900B9B994 /* libDataTodo.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libDataTodo.a; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -59,6 +63,7 @@
 				F77B141C2F6013B900B9B994 /* libCoreNetwork.a in Frameworks */,
 				F77B141E2F6013B900B9B994 /* libDomainTodo.a in Frameworks */,
 				F77A7AA12F6A3902004C2AB4 /* libDataWebSocket.a in Frameworks */,
+				F77A7AC22F6A7488004C2AB4 /* libSharedNavigation.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -90,6 +95,7 @@
 				E32EBD812F60498F00D3531A /* AppDIContainer+Repository.swift */,
 				E32EBD832F604A4500D3531A /* AppDIContainer+DataSource.swift */,
 				E32EBD852F604AEB00D3531A /* AppDIContainer+Core.swift */,
+				F77A7AC32F6A8264004C2AB4 /* AppDIContainer+Navigation.swift */,
 			);
 			path = Assembler;
 			sourceTree = "<group>";
@@ -97,6 +103,7 @@
 		F77B14152F6013B900B9B994 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				F77A7AC12F6A7488004C2AB4 /* libSharedNavigation.a */,
 				F77A7AA32F6A3C76004C2AB4 /* libCoreWebSocket.a */,
 				F77A7A9D2F6A3902004C2AB4 /* libCoreSocket.a */,
 				F77A7A9E2F6A3902004C2AB4 /* libDataWebSocket.a */,
@@ -215,6 +222,7 @@
 				E32EBD7E2F60490F00D3531A /* AppDIContainer+Store.swift in Sources */,
 				E32EBD862F604AEB00D3531A /* AppDIContainer+Core.swift in Sources */,
 				E32EBD802F60493D00D3531A /* AppDIContainer+UseCase.swift in Sources */,
+				F77A7AC42F6A8264004C2AB4 /* AppDIContainer+Navigation.swift in Sources */,
 				E32EBD842F604A4500D3531A /* AppDIContainer+DataSource.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
